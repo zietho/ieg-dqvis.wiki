@@ -8,7 +8,7 @@ The goal is to visualize Data Quality problems in overview and detail, where the
 
 # How to run the application?
 
-# Setting Paths
+## Setting Paths
 First you need both, a data file and a specification file in order to start up TimeBench. For instance: 
 * test.csv (simple csv file)
 * spec.xml (how such a file should be structured can be taken from TimeBench demos)
@@ -29,6 +29,18 @@ This server automatically loads the data on initialization in the background by 
 Our client is an d3.js visualization that queries the data on the server by using d3's built in json GET (CORS) requests. As d3 has to run on a webserver and can not be executed locally, you can use the build in python webserver, by using the following command (as proposed in the [d3 wiki](https://github.com/mbostock/d3/wiki)): 
   
 'python -m SimpleHTTPServer 8888 &' 
+
+## PORTS
+
+One last important thing is the following ports, which the server make use of: 
+* HTTP/Jetty: 8080
+* Python Webserver: 8888
+
+Make sure that both ports are open and not bound to other applications. To check whether a port is currently used, you can use the following terminal command: 
+
+'lsof -i :8080'
+
+
 
 
 
