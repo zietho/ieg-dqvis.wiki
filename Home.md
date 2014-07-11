@@ -13,8 +13,8 @@ First you need both, a data file and a specification file in order to start up T
 * spec.xml (how such a file should be structured can be taken from TimeBench demos)
 Both files are defined as Strings and can be found in the [HelloWorldApplication.java](https://github.com/zietho/ieg-dqvis/blob/master/src/main/java/helloworld/HelloWorldApplication.java) class. 
 
-`public void initialize(Bootstrap<HelloWorldConfiguration> bootstrap) {
-
+`
+public void initialize(Bootstrap<HelloWorldConfiguration> bootstrap) {
         //set paths for data
         final String data = "src/main/resources/data/01_raw_data_set1_preprocessed_markus.csv";
         final String spec = "src/main/resources/data/spec2.xml";`
