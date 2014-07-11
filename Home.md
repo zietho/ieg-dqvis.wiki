@@ -12,8 +12,10 @@ First you need both, a data file and a specification file in order to start up T
 * test.csv (simple csv file)
 * spec.xml (how such a file should be structured can be taken from TimeBench demos)
 
-The you need to start the HTTP server by using the following commandline command:
-
+Second, you need to start the HTTP server by using the following commandline command:
 `java -jar target/hello-world-0.0.1-SNAPSHOT.jar server hello-world.yml  `
+
+The server was built according the hello-world example from https://dropwizard.github.io/dropwizard/getting-started.html
+
 
 
