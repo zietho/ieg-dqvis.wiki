@@ -28,7 +28,7 @@ This server automatically loads the data on initialization in the background by 
 ## The Client
 Our client is an d3.js visualization that queries the data on the server by using d3's built in json GET (CORS) requests. As d3 has to run on a webserver and can not be executed locally, you can use the build in python webserver, by using the following command (as proposed in the [d3 wiki](https://github.com/mbostock/d3/wiki)): 
   
-'python -m SimpleHTTPServer 8888 &' 
+`python -m SimpleHTTPServer 8888 &`
 
 ## PORTS
 
@@ -38,7 +38,7 @@ One last important thing is the following ports, which the server make use of:
 
 Make sure that both ports are open and not bound to other applications. To check whether a port is currently used, you can use the following terminal command: 
 
-'lsof -i :8080'
+`lsof -i :8080`
 
 
 
