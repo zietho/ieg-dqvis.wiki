@@ -2,7 +2,7 @@
 
 To run the whole application it requires to do the following four steps.
 
-## Clone the project on your PC
+## Clone the project to your PC
 
 The first step to run this application is to clone the project to your PC. 
 As all dependencies have been "mavenized" and are now available under my github project "mvn", there is no need to add any libraries. Moreover, after cloning the project there is the following two essential things to get the application running:
