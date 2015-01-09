@@ -21,6 +21,6 @@ For the following [reasons](https://github.com/mbostock/d3/wiki) one has to star
 
 > When developing locally, note that your browser may enforce strict permissions for reading files out of the local file system. If you use d3.xhr locally (including d3.json et al.), you must have a local web server...
 
-An easy way to do so is to use a python web server. To run such a web server we open a terminal and go to the directory where the html files reside. There we enter the following command:   
+An easy way to do so is to use a python web server. To run such a web server we open a terminal and go to the directory where the html files reside, where we enter the following command:   
 
 `python -m SimpleHTTPServer 8888 &`
