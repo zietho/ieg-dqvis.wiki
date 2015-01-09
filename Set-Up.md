@@ -3,7 +3,7 @@
 The first step to run this application is to clone the project to your PC. 
 As all dependencies have been "mavenized" and are now available under my github project "mvn", there is no need to add any libraries. Moreover, after cloning the project there is the following two essential things to get the application running:
 
-1. Start a local webserver because of d3.js 
+## Start a local webserver because of d3.js 
 
 For the following [reasons](https://github.com/mbostock/d3/wiki) one has to start a web server: 
 
@@ -13,11 +13,11 @@ An easy way to run a webserver is to run a python web server:
 
 `python -m SimpleHTTPServer 8888 &`
 
-2. Package the project
+## Package the project
 
 Go to the folder where the cloned git repository resides and use `mvn package` to prepare the project for execution.
   
-3. Run the RESTful application. 
+## Run the RESTful application. 
 
 In the same folder, where the git repository resides, one can run the application by using the following command: 
 
