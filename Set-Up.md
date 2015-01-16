@@ -23,10 +23,9 @@ After we have cloned and packaged the project, we can run the application by goi
 
 ## Run the RESTful application (with IntelliJ)
 
-Alternatively, one can run the main method of the _Application.java_ class with the following parameters:
+Alternatively, one can run the main method of the [Application.java](../blob/master/src/main/java/app/Application.java) class with the following parameters:
 
 `server config.yml `
-
 
 ## Start a local webserver because of d3.js 
 
