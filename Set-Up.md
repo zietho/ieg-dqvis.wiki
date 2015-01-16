@@ -13,7 +13,7 @@ In order to generate the fat .jar file we first need to package it with maven. F
 
 ## Run the RESTful application. 
 
-After we have cloned and packaged the project, we can run the application by going into the target folder in a terminal. In the terminal we can use `java -jar target/ieg-dqvis-1.0-SNAPSHOT.jar' to run the RESTful application:  
+After we have cloned and packaged the project, we can run the application by going into the target folder in a terminal. In the terminal we can use `java -jar target/ieg-dqvis-1.0-SNAPSHOT.jar` to run the RESTful application:  
 
 ## Start a local webserver because of d3.js 
 
