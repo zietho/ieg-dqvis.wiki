@@ -15,11 +15,18 @@ After successfully cloning the project to your machine, the project is ready to 
 
 In order to generate the fat .jar file we first need to package it with maven. For this, go to the folder where the previously cloned git repository resides and execute `mvn package` to generate the .jar file within the target folder of the maven folder structure.
 
-## Run the RESTful application. 
+## Run the RESTful application (with jar) 
 
 After we have cloned and packaged the project, we can run the application by going into the target folder in a terminal. In the terminal we can use the following command to run the RESTful application: 
 
 `java -jar target/ieg-dqvis-1.0-SNAPSHOT.jar`  
+
+## Run the RESTful application (with IntelliJ)
+
+Alternatively, one can run the main method of the _Application.java_ class with the following parameters:
+
+`server config.yml `
+
 
 ## Start a local webserver because of d3.js 
 
