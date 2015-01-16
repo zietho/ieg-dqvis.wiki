@@ -30,15 +30,7 @@ Our client is an d3.js visualization that queries the data on the server by usin
   
 `python -m SimpleHTTPServer 8888 &`
 
-## PORTS
 
-One last important thing is the following ports, which the server make use of: 
-* HTTP/Jetty: 8080
-* Python Webserver: 8888
-
-Make sure that both ports are open and not bound to other applications. To check whether a port is currently used, you can use the following terminal command: 
-
-`lsof -i :8080`
 
 
 
